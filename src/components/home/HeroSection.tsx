@@ -106,15 +106,18 @@ export default function HeroSection() {
                     >
                         <Link
                             href="/packages"
-                            className="inline-flex items-center justify-center gap-4 rounded-full bg-[#C25A37] px-8 py-5 text-xs font-black tracking-widest hover:bg-white hover:text-black transition-all duration-300 group"
+                            className="inline-flex items-center justify-center gap-4 rounded-full bg-[#C25A37] px-8 py-5 text-xs font-black tracking-widest text-white hover:bg-white hover:!text-black transition-all duration-300 group"
                         >
                             START YOUR JOURNEY
-                            <ArrowUpRight size={18} className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+                            <ArrowUpRight
+                                size={18}
+                                className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
+                            />
                         </Link>
 
                         <Link
                             href="/about"
-                            className="inline-flex items-center justify-center gap-3 rounded-full border border-white/35 bg-white/5 backdrop-blur-sm px-8 py-5 text-xs font-bold tracking-widest hover:bg-white hover:text-black transition-all duration-300"
+                            className="inline-flex items-center justify-center gap-3 rounded-full border border-white/35 bg-white/5 backdrop-blur-sm px-8 py-5 text-xs font-bold tracking-widest hover:bg-white hover:!text-black transition-all duration-300"
                         >
                             <Play size={15} fill="currentColor" />
                             MEET YOUR TRAINER
